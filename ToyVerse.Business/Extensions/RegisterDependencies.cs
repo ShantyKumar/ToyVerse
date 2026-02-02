@@ -13,6 +13,7 @@ namespace ToyVerse.Business.Extensions
             services.AddScoped<IDataInfrastructure, DataInfrastructure>();
             services.AddScoped<IRoleRepository, RoleRepository>();
             services.AddScoped<IProductFileRepository, ProductFileRepository>();
+            services.AddScoped<ICategoryRepository, CategoryRepository>();
             return services;
         }
 
@@ -20,6 +21,7 @@ namespace ToyVerse.Business.Extensions
         {
             services.AddScoped<IRoleService, RoleService>();
             services.AddScoped<IFileService, CloudinaryFileService>();
+            services.AddScoped<ICategoryService, CategoryService>();
             return services;
         }
     }
