@@ -12,14 +12,14 @@ namespace ToyVerse.Business.Extensions
         {
             services.AddScoped<IDataInfrastructure, DataInfrastructure>();
             services.AddScoped<IRoleRepository, RoleRepository>();
-
+            services.AddScoped<IProductFileRepository, ProductFileRepository>();
             return services;
         }
 
-        public static IServiceCollection RegisterServices( this IServiceCollection services)
+        public static IServiceCollection RegisterServices(this IServiceCollection services)
         {
             services.AddScoped<IRoleService, RoleService>();
-
+            services.AddScoped<IFileService, CloudinaryFileService>();
             return services;
         }
     }
