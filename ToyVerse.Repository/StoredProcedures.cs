@@ -18,5 +18,15 @@
 
         // -------------------- ProductFile --------------------
         public const string CreateProductFile = "sp_ProductFile_Insert";
+
+
+        // -------- Products --------
+        public const string CreateProduct = "sp_Product_Insert";
+        public const string UpdateProduct = "sp_Product_Update";
+        public const string DeleteProduct = "sp_Product_Delete";
+        public const string GetProductById = "sp_Product_GetById";
+        public const string GetAllProducts = "sp_Product_GetAll";
+        public const string GetProductsByCategory = "sp_Product_GetByCategory";
+
     }
 }
